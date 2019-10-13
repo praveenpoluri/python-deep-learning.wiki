@@ -6,6 +6,7 @@
 ### Task1:
  Program to find longest sub string:
 Iterating for loop over length of the string by changing the index of string and checking the max length of the substring and returning the substring with maximum length:
+
 ![](https://github.com/praveenpoluri/python-deep-learning/blob/master/Lab_1/source/Lab1_Task1.PNG)
 Output:
 ![](https://github.com/praveenpoluri/python-deep-learning/blob/master/Lab_1/source/Lab1_Task1_out.PNG)
