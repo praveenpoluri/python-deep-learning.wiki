@@ -1,13 +1,22 @@
+# Dinesh Kusam
+### Class id: 18
+
 # Praveen Poluri
+### Class id: 27
+
 # Praneeth Thota
+### Class id: 33
 
 ## Python Lab assignment1:
 
-### Introduction: The accompanying task center around to make one acquainted with python fundamental subjects
+### Introduction: 
+The accompanying task center around to make one acquainted with python fundamental subjects
 
-### Objectives: The objective is to perform 8 tasks which contains basic python and machine learning concepts
+### Objectives: 
+The objective is to perform 8 tasks which contains basic python and machine learning concepts
 
-### Approaches/Tools: We have used Pycharm and Colab.
+### Approaches/Tools: 
+We have used Pycharm and Colab.
 
 ### Workflow:
 ### Task1:
@@ -95,14 +104,17 @@ Output:
 
 
 
-### Datasets: The datasets we have used are
+### Datasets: 
+The datasets we have used are
 1.[Iris dataset](https://github.com/praveenpoluri/python-deep-learning/blob/master/Lab_1/code/Iris.csv)
 
 2.[Income Evaluation Dataset](https://github.com/praveenpoluri/python-deep-learning/blob/master/Lab_1/code/income_evaluation.csv)
 
-### Parameters: We have calculated the accuracy and silheouette score in various tasks
+### Parameters: 
+We have calculated the accuracy and silheouette score in various tasks
 
-### Conclusion: Hence, we conclude that we have accomplished the given tasks successfully and gained handful of knowledge on the basic python and machine learning techniques.
+### Conclusion: 
+Hence, we conclude that we have accomplished the given tasks successfully and gained handful of knowledge on the basic python and machine learning techniques.
 
 
 
