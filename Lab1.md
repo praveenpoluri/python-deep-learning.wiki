@@ -3,6 +3,13 @@
 
 ## Python Lab assignment1:
 
+### Introduction: The accompanying task center around to make one acquainted with python fundamental subjects
+
+### Objectives: The objective is to perform 8 tasks which contains basic python and machine learning concepts
+
+### Approaches/Tools: We have used Pycharm and Colab.
+
+### Workflow:
 ### Task1:
  Program to find longest sub string:
 Iterating for loop over length of the string by changing the index of string and checking the max length of the substring and returning the substring with maximum length:
@@ -88,7 +95,14 @@ Output:
 
 
 
+### Datasets: The datasets we have used are
+1.[Iris dataset](https://github.com/praveenpoluri/python-deep-learning/blob/master/Lab_1/code/Iris.csv)
 
+2.[Income Evaluation Dataset](https://github.com/praveenpoluri/python-deep-learning/blob/master/Lab_1/code/income_evaluation.csv)
+
+### Parameters: We have calculated the accuracy and silheouette score in various tasks
+
+### Conclusion: Hence, we conclude that we have accomplished the given tasks successfully and gained handful of knowledge on the basic python and machine learning techniques.
 
 
 
